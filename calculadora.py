@@ -5,3 +5,7 @@ def suma(a, b):
 def resta(a, b):
     return a - b
 
+# función para la operación de multiplicacion
+def multiplicacion(a, b):
+    return a * b
+
