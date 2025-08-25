@@ -9,6 +9,12 @@ def resta(a, b):
 def multiplicacion(a, b):
     return a * b
 
+#función para la operación de division
+def division(a, b):
+    if b == 0:
+        return "Error: No se puede dividir por cero."
+    return a / b
+
 
 print("Selecciona una operación:")
 print("1. Suma")
@@ -34,4 +40,6 @@ else:
         print(f"Resultado: {num1} / {num2} = {division(num1, num2)}")
     else:
         print("Opción no válida. Por favor, elige una opción entre 1 y 4.")
+
+
 
